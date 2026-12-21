@@ -2,448 +2,330 @@
 <html lang="en">
 
 <head>
-
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ActorDetector: The Shazam for Actors | Who Is This Actor?</title>
   <meta name="description"
-    content="ActorDetector detects celebrities via face recognition, powered by AI. Shazam for faces.">
+    content="The Shazam for faces: take a photo of your TV or upload a screenshot, and ActorDetector names the actor and lists their films. Free app.">
   <meta name="author" content="Matthias Lang">
-
+  <link rel="canonical" href="https://www.actordetector.com/">
   <meta name="apple-itunes-app" content="app-id=1391695285">
+  <meta name="theme-color" content="#7b4397">
+  <link rel="icon" type="image/png" href="/img/favicon.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 
-  <title>ActorDetector - The Shazam for Faces</title>
-
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom fonts for this template -->
-  <link rel="stylesheet" href="vendor/font-awesome/css/font-awesome.min.css">
-  <link rel="stylesheet" href="vendor/simple-line-icons/css/simple-line-icons.css">
-  <link href="https://fonts.googleapis.com/css?family=Lato" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Catamaran:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Muli" rel="stylesheet">
-  <link rel="stylesheet" href="device-mockups/device-mockups.min.css">
-  <link href="css/new-age.min.css" rel="stylesheet">
-
-  <meta property="og:url" content="http://www.actordetector.com/index.html" />
-  <meta property="og:title" content="ActorDetector - The Shazam for Actors" />
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ActorDetector">
+  <meta property="og:url" content="https://www.actordetector.com/">
+  <meta property="og:title" content="ActorDetector: The Shazam for Actors">
   <meta property="og:description"
-    content="This free app lets you easily detect actors and celebrities via face recognition, powered by AI." />
-  <meta property="og:image" content="http://www.actordetector.com/img/screenshot.gif" />
+    content="Who is this actor? Take a photo or upload a screenshot and get the name and films. Free for iPhone and Android.">
+  <meta property="og:image" content="https://www.actordetector.com/img/og-actordetector.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.actordetector.com/#website",
+        "name": "ActorDetector",
+        "url": "https://www.actordetector.com/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://www.actordetector.com/#app",
+        "name": "ActorDetector",
+        "alternateName": ["The Shazam for Actors", "The Shazam for Faces"],
+        "description": "Free app that identifies actors and celebrities from a photo or screenshot with AI face recognition and shows their biography and films.",
+        "url": "https://www.actordetector.com/",
+        "image": "https://www.actordetector.com/img/app-logo.png",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "iOS 15.0 or later, Android 7.0 or later",
+        "datePublished": "2018-08-02",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Matthias Lang", "url": "https://www.matthias-lang.st" },
+        "sameAs": [
+          "https://apps.apple.com/app/id1391695285",
+          "https://play.google.com/store/apps/details?id=com.setnet.actordetector"
+        ]
+      }
+    ]
+  }
+  </script>
 
   <style>
-    header.masthead {
-      height: auto
-    }
+    :root { --red: #dc2430; --purple: #7b4397; --ink: #23203a; --muted: #5b5870; --line: #e7e4ef }
+    * { box-sizing: border-box }
+    html { -webkit-text-size-adjust: 100% }
+    body { margin: 0; color: var(--ink); background: #fff; font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif }
+    img { max-width: 100%; height: auto }
+    a { color: #6a3587 }
+    h1, h2, h3 { line-height: 1.2; text-wrap: balance }
+    h2 { font-size: 32px; margin: 0 0 20px }
+    h3 { font-size: 20px; margin: 0 0 6px }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px }
+    section { padding: 64px 0 }
+    section.tint { background: #f7f5fb }
 
-    h4.flexbox {
-      margin-bottom: 30px;
-      display: flex;
-      margin-bottom: 44px
-    }
+    .hero { color: #fff; background: url(img/bg-pattern.png), linear-gradient(to left, var(--purple), var(--red)) }
+    .hero .wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; padding-top: 56px; padding-bottom: 56px }
+    .brand { display: flex; align-items: center; gap: 14px; font-weight: 600 }
+    .brand img { width: 56px; height: 56px; border-radius: 12px }
+    .hero h1 { font-size: 52px; margin: 28px 0 16px }
+    .hero p { font-size: 20px; margin: 0 0 28px; max-width: 34em }
+    .hero .lead { font-size: 28px; font-weight: 600; line-height: 1.3; margin-bottom: 14px }
+    .badges { display: flex; flex-wrap: wrap; gap: 12px }
+    .badges img { display: block; height: 56px; width: auto }
+    .hero small { display: block; margin-top: 16px; font-size: 15px }
+    .shots { display: flex; align-items: flex-start; justify-content: center; gap: 20px }
+    .shots img { width: 46%; max-width: 230px; border-radius: 22px; border: 6px solid #15131f; box-shadow: 0 18px 40px rgba(0, 0, 0, .35) }
+    .shots img + img { margin-top: 44px }
 
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px }
+    .steps { list-style: none; margin: 0; padding: 0; counter-reset: s }
+    .steps li { counter-increment: s }
+    .steps li::before { content: counter(s); display: block; font-size: 32px; font-weight: 700; color: var(--red) }
+    .grid p { margin: 0; color: var(--muted) }
+    .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 48px }
+    .cols p:last-child, .cols ul:last-child { margin-bottom: 0 }
 
-    .praise-grid {
-      margin: 16px;
-      display: grid;
-      grid-gap: 20px;
-      grid-template-columns: 1fr 1fr 1fr
-    }
+    .praise { color: #fff; background: url(img/bg-pattern.png), linear-gradient(to left, var(--purple), var(--red)) }
+    .praise h2 { text-align: center; margin-bottom: 32px }
+    .reviews { columns: 3; column-gap: 20px; margin-bottom: -20px }
+    .reviews figure { margin: 0 0 20px; padding: 20px; background: #56213f; border-radius: 6px; break-inside: avoid }
+    .reviews h3 { font-size: 18px; margin: 0 0 8px }
+    .reviews blockquote { margin: 0 0 12px; font-size: 16px }
+    .reviews figcaption { font-size: 14px; font-weight: 600 }
 
-    .praise-grid div {
-      border-radius: 4px;
-      padding: 12px;
-      background-color: rgba(0, 0, 0, 0.27)
-    }
+    .faq { max-width: 760px }
+    .faq h3 { margin-top: 30px }
+    .faq p { margin: 0 }
 
-    .praise-grid p {
-      font-size: 15px
-    }
+    .cta { color: #fff; text-align: center; background: linear-gradient(to left, var(--purple), var(--red)) }
+    .cta .badges { justify-content: center }
+    footer { padding: 32px 0; font-size: 15px; color: var(--muted) }
+    footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px }
 
-    .praise-grid h6 {
-      font-weight: 600
-    }
-
- .praise h1 {
-        margin-top: 8px;
-      }
-
-
-    @media only screen and (max-device-width : 960px) {
-
-      .praise-grid {
-        margin: 4px;
-        display: grid;
-        grid-gap: 20px;
-        grid-template-columns: 1fr
-      }
-
-      .praise h1 {
-        margin-top: 14px;
-      }
-
-
-      h2 {
-        font-size: 24px;
-      }
-
-      h4.flexbox {
-        flex-direction: column;
-
-      }
-
-      h4.flexbox img {
-        margin-bottom: 24px;
-      }
-
-      h4 {
-        font-size: 20px
-      }
+    @media (max-width: 860px) {
+      section { padding: 48px 0 }
+      h2 { font-size: 27px }
+      .hero .wrap, .cols, .grid { grid-template-columns: 1fr }
+      .hero .wrap { padding-top: 32px; padding-bottom: 40px; gap: 36px }
+      .hero h1 { font-size: 38px; margin-top: 22px }
+      .hero p { font-size: 18px }
+      .hero .lead { font-size: 23px }
+      .badges img { height: 48px }
+      .cols { gap: 36px }
+      .reviews { columns: 1 }
     }
   </style>
-
 </head>
 
-<body id="page-top">
+<body>
 
-  <header class="masthead">
-    <div class="container">
-      <div class="row h-100">
-        <div class="col-lg-7 my-auto">
-          <div class="header-content mx-auto" style="margin-top: -80px">
-            <h1>ActorDetector</h1>
-            <h2 class="mb-5">The Shazam for Faces</h2>
-            <h4 class="flexbox">
-              <div class="img"><img src="img/app-logo.png" style="width: 120px; margin-right: 12px"></div>
-              <div class="description">
-                ActorDetector detects actors and celebrities with face recognition, powered by AI. <br />Developed by
-                Matthias Lang.
-              </div>
-            </h4>
-
-            <a class="badge-link" href="https://itunes.apple.com/de/app/actordetector/id1391695285?mt=8">
-              <img src="img/app-store-badge.svg" alt="" style="height: 60px; margin-bottom: 6px; ">
-            </a>
-            <a class="badge-link" href="https://play.google.com/store/apps/details?id=com.setnet.actordetector">
-              <img src="img/google-play-badge.svg" alt="" style="height: 60px; margin-bottom: 6px; ">
-            </a>
-
-          </div>
+  <header class="hero">
+    <div class="wrap">
+      <div>
+        <div class="brand">
+          <img src="img/app-logo.webp" width="56" height="56" alt="">
+          <div>ActorDetector</div>
         </div>
-        <div class="col-lg-5 my-auto">
-          <div class="device-container" style="margin-top:12px">
-            <div class="device-mockup iphone6_plus portrait black">
-              <div class="device">
-                <div class="screen">
-                  <!-- Demo image for screen mockup, you can put an image here, some HTML, an animation, video, or anything else! -->
-                  <img src="img/screenshot.gif" class="img-fluid" alt="">
-                </div>
-                <div class="button">
-                  <!-- You can hook the "home button" to some JavaScript events or just remove it -->
-                </div>
-              </div>
-            </div>
-          </div>
+        <h1>The Shazam for Actors</h1>
+        <p class="lead">Who is this actor? Find out from a photo.</p>
+        <p>You know the face but not the name? Take a photo of your TV or upload a screenshot. ActorDetector names the
+          actor and shows you where you’ve seen them before.</p>
+        <div class="badges">
+          <a href="https://apps.apple.com/app/id1391695285"><img src="img/app-store-badge.svg" width="168" height="56"
+              alt="Download ActorDetector on the App Store"></a>
+          <a
+            href="https://play.google.com/store/apps/details?id=com.setnet.actordetector&amp;referrer=utm_source%3Dactordetector.com%26utm_medium%3Dwebsite"><img
+              src="img/google-play-badge.svg" width="189" height="56" alt="Get ActorDetector on Google Play"></a>
         </div>
-
-        <div class="praise col-lg-12 my-auto">
-          <h1>
-            <center>Why people love it ⭐️⭐️⭐️⭐️⭐️</center>
-          </h1>
-
-          <div class="praise-grid">
-            <div>
-              <p>Had a really hard time searching for this random actor I found in a Geico commercial. Spent several
-                hours looking for his name or even the commercial, but no luck. Uploaded a screenshot and knew his name
-                within seconds really didn’t expect this app to work and it performed perfectly 10 out of 10 would
-                recommend.!!</p>
-              <p>TheoRobinson, 12/28/2022</p>
-            </div>
-            <div>
-              <p>Extremely accurate! It was bugging me that I couldn't figure out who this actor was that showed up
-                briefly in a series. I recognised him, but couldn't place where from. I tried searching the entire
-                series cast and found nothing. Found this app and honestly didn't expect much, so super pleased when it
-                found the actor immediately! 😎👊🏻 It showed me exactly what he's been in, things Google didn't even
-                bring up upon a name search 💪🏻 Definitely recommend this app 🤩</p>
-              <p>Destiny Bianca Rosa</p>
-            </div>
-            <div>
-              <p>I wanted to find out who an actress was in a program that I was watching and her name wasn't in the
-                credits. l found this app to try out and it works perfectly, I just paused the program, took a picture
-                and then used the app. It took about five seconds to find the actress. I would give this app twenty
-                stars as it's the best app I've ever used.</p>
-              <p>Kevin Barker</p>
-            </div>
-            <div>
-              <p>At first it did not work because the picture of the person of interest had their eyes closed, but after
-                taking a better non-blurry picture with the eyes open it worked. Great app!!</p>
-              <p>Ryan_iTunes, 08/19/2021</p>
-            </div>
-            <div>
-              <p>fantastic! I have never wrote a review in my life but I'm so pleasantly surprised by this app I'm going out of my way to. downloaded it because I couldnt placed a small time actress and had almost 0 faith it would work but it did brilliantly. this will be my new go to instead of scrolling through imdb to place actors!</p>
-              <p>Shaun kendrew</p>
-            </div>
-            <div>
-              <p>Just downloaded this because an actor was shown in the crowd of a comedy central roast and I couldn't
-                for the life of me recall what I saw him in... Uploaded a blurry shot of my TV, not expecting much, but
-                not only did it save me from wracking my brain on that actor, it also gave me 2/4 blurred out celebs in
-                the background too!</p>
-              <p>Ashley Smith</p>
-            </div>
-          </div>
-        </div>
-
+        <small>Free, with ads. No account and no subscription.</small>
+      </div>
+      <div class="shots">
+        <img src="img/scan-actor-photo.webp" width="480" height="853"
+          alt="Taking a photo of an actor with ActorDetector, the face is framed">
+        <img src="img/actor-result.webp" width="480" height="853"
+          alt="ActorDetector result: George Clooney, 99% probability, with biography and films">
       </div>
     </div>
   </header>
 
+  <main>
+
+    <section>
+      <div class="wrap">
+        <h2>How to identify an actor from a picture</h2>
+        <ol class="steps grid">
+          <li>
+            <h3>Take a photo of the face</h3>
+            <p>Photograph the TV, laptop or a magazine, or pick a screenshot from your photo library.</p>
+          </li>
+          <li>
+            <h3>Let the app compare the face</h3>
+            <p>AI face recognition looks for a match among actors and other celebrities. It takes a few seconds.</p>
+          </li>
+          <li>
+            <h3>Get the name and the films</h3>
+            <p>You see the name, how sure the app is, a short biography, and the actor’s films and series.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap cols">
+        <div>
+          <h2>What ActorDetector recognises</h2>
+          <p>Film and TV actors, from today’s stars to classic Hollywood, plus musicians, athletes, politicians and other
+            public figures. Since 2021 the app has recognised more than 50,000 different people.</p>
+          <p>It also finds several people in one picture, which helps with cast photos and group scenes.</p>
+        </div>
+        <div>
+          <h2>Tips for a good match</h2>
+          <ul>
+            <li>Choose a moment when the face is turned to the camera.</li>
+            <li>Both eyes should be open and visible.</li>
+            <li>Get close: the bigger and sharper the face, the better.</li>
+            <li>Dark scene? Wait for a brighter shot.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="praise">
+      <div class="wrap">
+        <h2>Why people love it <span aria-hidden="true">⭐️⭐️⭐️⭐️⭐️</span></h2>
+        <div class="reviews">
+          <figure>
+            <h3>This app is FANtastic</h3>
+            <blockquote>I so love this app! If you’re like me and always saying “who is that guy?” What have I seen her in
+              before?” “They look sooo familiar!!!” This is the app for you! Just pause your screen, take a picture, and …
+              voilà! You have your answer!</blockquote>
+            <figcaption>Jillybean917, App Store, December 2026</figcaption>
+          </figure>
+          <figure>
+            <h3>Wow!</h3>
+            <blockquote>I don’t know why people are complaining about the ads! This app is awesome and the ads are nothing compared to the time it took to look up what ever episode I was on and go through the cast to find the person that looked familiar. It’s so much faster even with the ads than what I was doing so this app is awesome!</blockquote>
+            <figcaption>ChristyFayeFaye, App Store, July 2025</figcaption>
+          </figure>
+          <figure>
+            <h3>Amazing!</h3>
+            <blockquote>I had the hardest time finding an actress’ name from a commercial I recently saw. I downloaded this
+              app and it immediately told me who she is!</blockquote>
+            <figcaption>Ali Neville, App Store, November 2024</figcaption>
+          </figure>
+          <figure>
+            <h3>Very good</h3>
+            <blockquote>I put in 10 obscure celebrities and this app identified all of them correctly</blockquote>
+            <figcaption>CashEmeraldIsles, App Store, August 2019</figcaption>
+          </figure>
+          <figure>
+            <h3>Better than I even expected</h3>
+            <blockquote>Had a really hard time searching for this random actor I found in a Geico commercial. Spent several hours looking for his name or even the commercial, but no luck. Uploaded a screenshot and knew his name within seconds really didn’t expect this app to work and it performed perfectly 10 out of 10 would recommend.!!</blockquote>
+            <figcaption>TheoRobinson, App Store, December 2022</figcaption>
+          </figure>
+          <figure>
+            <blockquote>I wanted to find out who an actress was in a program that I was watching and her name wasn't in the credits. l found this app to try out and it works perfectly, I just paused the program, took a picture and then used the app. It took about five seconds to find the actress. I would give this app twenty stars as it's the best app I've ever used.</blockquote>
+            <figcaption>Kevin Barker, Google Play, October 2022</figcaption>
+          </figure>
+          <figure>
+            <h3>Surprisingly Good!!!</h3>
+            <blockquote>I try to remember the names of people I have seen in movies &amp; television, but I often get stuck &amp; frustrated. I searched for a website to upload photos of actresses/actors &amp; found out about this app…now, I don’t have to get stuck &amp; frustrated. VERY USEFUL APP!!!🙏🏾👍🏾👏🏾</blockquote>
+            <figcaption>Cougarliciouskat, App Store, June 2023</figcaption>
+          </figure>
+          <figure>
+            <blockquote>Extremely accurate! It was bugging me that I couldn't figure out who this actor was that showed up briefly in a series. I recognised him, but couldn't place where from. I tried searching the entire series cast and found nothing. Found this app and honestly didn't expect much, so super pleased when it found the actor immediately! 😎👊🏻 It showed me exactly what he's been in, things Google didn't even bring up upon a name search 💪🏻 Definitely recommend this app 🤩</blockquote>
+            <figcaption>Destiny Bianca Rosa, Google Play, December 2021</figcaption>
+          </figure>
+          <figure>
+            <h3>Best app ever!</h3>
+            <blockquote>Literally hit the nail on the head, it is truely Shazam for actors.</blockquote>
+            <figcaption>alastairgig, App Store, September 2020</figcaption>
+          </figure>
+          <figure>
+            <blockquote>Just downloaded this because an actor was shown in the crowd of a comedy central roast and I couldn't for the life of me recall what I saw him in... Uploaded a blurry shot of my TV, not expecting much, but not only did it save me from wracking my brain on that actor, it also gave me 2/4 blurred out celebs in the background too!</blockquote>
+            <figcaption>Ashley Smith, Google Play, December 2022</figcaption>
+          </figure>
+          <figure>
+            <blockquote>fantastic! I have never wrote a review in my life but I'm so pleasantly surprised by this app I'm going out of my way to. downloaded it because I couldnt placed a small time actress and had almost 0 faith it would work but it did brilliantly. this will be my new go to instead of scrolling through imdb to place actors!</blockquote>
+            <figcaption>Shaun kendrew, Google Play, September 2021</figcaption>
+          </figure>
+          <figure>
+            <h3>Shazam of actors</h3>
+            <blockquote>At first it did not work because the picture of the person of interest had their eyes closed, but
+              after taking a better non-blurry picture with the eyes open it worked. Great app!!</blockquote>
+            <figcaption>Ryan_iTunes, App Store, August 2021</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="tint">
+      <div class="wrap faq">
+        <h2>Questions and answers</h2>
+
+        <h3>Is there a Shazam for actors and celebrities?</h3>
+        <p>Yes. ActorDetector works like Shazam, but for faces: instead of listening to a song, it looks at a photo and tells
+          you who the actor or celebrity is. It is an independent app and not connected to Shazam.</p>
+
+        <h3>Is there an app that tells you who an actor is?</h3>
+        <p>Yes. ActorDetector is a free app for iPhone, iPad and Android that identifies actors and celebrities from a photo
+          or screenshot. It shows the name, a short biography, and their films and series.</p>
+
+        <h3>Can I identify an actor from a screenshot?</h3>
+        <p>Yes. Choose the screenshot from your photo library instead of taking a new photo. Some streaming apps turn
+          screenshots black. In that case, photograph the screen with your phone.</p>
+
+        <h3>Does it work with a photo of my TV?</h3>
+        <p>Yes, with live TV, streaming and films. Take a photo of the screen when the face is clearly visible.</p>
+
+        <h3>How accurate is it?</h3>
+        <p>Every result shows a probability, so you can judge the match yourself. Well-known faces in sharp photos usually
+          score above 90%. Small roles, blurry pictures and side views are harder, and the app can be wrong.</p>
+
+        <h3>Is ActorDetector free?</h3>
+        <p>Yes. The app is paid for by ads. There is no subscription and you don’t need an account.</p>
+
+        <h3>What if the person isn’t famous?</h3>
+        <p>Then the app estimates age and mood, and can show which star the face looks like. It does not reveal the names of
+          private people.</p>
+
+        <h3>Who makes ActorDetector?</h3>
+        <p>Matthias Lang, a developer from Munich, Germany. Film and TV fans have loved ActorDetector since 2018, and it still
+          makes their day when a face finally gets its name.</p>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>Next time you ask “who is that?”, take a photo.</h2>
+        <div class="badges">
+          <a href="https://apps.apple.com/app/id1391695285"><img src="img/app-store-badge.svg" width="168" height="56"
+              alt="Download ActorDetector on the App Store" loading="lazy"></a>
+          <a
+            href="https://play.google.com/store/apps/details?id=com.setnet.actordetector&amp;referrer=utm_source%3Dactordetector.com%26utm_medium%3Dwebsite"><img
+              src="img/google-play-badge.svg" width="189" height="56" alt="Get ActorDetector on Google Play"
+              loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
   <footer>
-    <div class="container">
-      <p>&copy; by Matthias Lang. All Rights Reserved.</p>
-      <ul class="list-inline">
-        <li class="list-inline-item">
-          <a href="#" data-toggle="modal" data-target="#privacyModal">Privacy</a>
-        </li>
-        <li class="list-inline-item">
-          <a href="#" data-toggle="modal" data-target="#imprintModal">Imprint</a>
-        </li>
-      </ul>
+    <div class="wrap">
+      <span>© Matthias Lang</span>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="imprint.html">Imprint</a>
     </div>
   </footer>
-
-  <div class="modal fade" id="imprintModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
-    aria-hidden="true">
-    <div class="modal-dialog" role="document">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="exampleModalLabel">IMPRINT</h5>
-          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-            <span aria-hidden="true">&times;</span>
-          </button>
-        </div>
-        <div class="modal-body">
-          ActorDetector is an app by writer/director/developer
-          <br>Matthias Lang
-          <a target="_blank" href="http://www.matthias-lang.st" style="color: blue">www.matthias-lang.st</a>
-          <p>
-            <br>Pfalzer-Wald-Straße 6
-            <br>81539 Munich, Germany
-            <br>mail (ät) matthias-lang.st
-          </p>
-
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal -->
-  <div class="modal fade" id="privacyModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
-    aria-hidden="true">
-    <div class="modal-dialog" role="document">
-      <div class="modal-content">
-        <div class="modal-header">
-          <h5 class="modal-title" id="exampleModalLabel">PRIVACY POLICY</h5>
-          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-            <span aria-hidden="true">&times;</span>
-          </button>
-        </div>
-        <div class="modal-body">
-          <h4>1. General</h4>​
-          <center>
-            <strong>The pictures you upload via ActorDetector are NEVER stored on our servers.</strong>
-          </center>
-          <br> The following gives a simple overview of what happens to your personal information when you visit our
-          website
-          or app ("ActorDetector"). Personal information is any data with which you could be personally identified.
-          Detailed
-          information on the subject of data protection can be found in our privacy policy found below. ​ ​
-          <br>Who is responsible for the data collection on this website? The data collected on this website are
-          processed
-          by the website operator. The operator's contact details can be found in the website's required legal notice
-          ("imprint").
-          ​ How do we collect your data? Some data are collected when you provide it to us. This could, for example, be
-          data
-          you enter on a contact form. ​ Other data are collected automatically by our IT systems when you visit the
-          website.
-          These data are primarily technical data such as the browser and operating system you are using or when you
-          accessed
-          the page. These data are collected automatically as soon as you enter our website. ​ What do we use your data
-          for?
-          Part of the data is collected to ensure the proper functioning of the website. Other data can be used to
-          analyze
-          how visitors use the site. ​ What rights do you have regarding your data? You always have the right to request
-          information about your stored data, its origin, its recipients, and the purpose of its collection at no
-          charge.
-          You also have the right to request that it be corrected, blocked, or deleted. You can contact us at any time
-          using
-          the address given in the legal notice if you have further questions about the issue of privacy and data
-          protection.
-          You may also, of course, file a complaint with the competent regulatory authorities. ​ ​ Analytics and
-          third-party
-          tools ​ When visiting our website, statistical analyses may be made of your surfing behavior. This happens
-          primarily
-          using cookies and analytics. The analysis of your surfing behavior is usually anonymous, i.e. we will not be
-          able
-          to identify you from this data. You can object to this analysis or prevent it by not using certain tools.
-          Detailed
-          information can be found in the following privacy policy. You can object to this analysis. We will inform you
-          below
-          about how to exercise your options in this regard. ​ ​
-          <p>
-          <h4>2. General information and mandatory information</h4>
-          Data protection ​ The operators of this website take the protection of your personal data very seriously. We
-          treat your personal
-          data as confidential and in accordance with the statutory data protection regulations and this privacy policy.
-          ​ If you use this website, various pieces of personal data will be collected. Personal information is any data
-          with which you could be personally identified. This privacy policy explains what information we collect and
-          what
-          we use it for. It also explains how and for what purpose this happens. ​ Please note that data transmitted via
-          the internet (e.g. via email communication) may be subject to security breaches. Complete protection of your
-          data from third-party access is not possible. ​ ​ Revocation of your consent to the processing of your data ​
-          Many data processing operations are only possible with your express consent. You may revoke your consent at
-          any
-          time with future effect. An informal email making this request is sufficient. The data processed before we
-          receive
-          your request may still be legally processed. ​ ​ Right to file complaints with regulatory authorities ​ If
-          there
-          has been a breach of data protection legislation, the person affected may file a complaint with the competent
-          regulatory authorities. The competent regulatory authority for matters related to data protection legislation
-          is the data protection officer of the German state in which our company is headquartered. A list of data
-          protection
-          officers and their contact details can be found at the following link:
-          https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html.
-          ​ ​ Right to data portability ​ You have the right to have data which we process based on your consent or in
-          fulfillment of a contract automatically delivered to yourself or to a third party in a standard,
-          machine-readable
-          format. If you require the direct transfer of data to another responsible party, this will only be done to the
-          extent technically feasible. ​ ​ Information, blocking, deletion ​ As permitted by law, you have the right to
-          be provided at any time with information free of charge about any of your personal data that is stored as well
-          as its origin, the recipient and the purpose for which it has been processed. You also have the right to have
-          this data corrected, blocked or deleted. You can contact us at any time using the address given in our legal
-          notice if you have further questions on the topic of personal data. ​ ​ Opposition to promotional emails ​ We
-          hereby expressly prohibit the use of contact data published in the context of website legal notice
-          requirements
-          with regard to sending promotional and informational materials not expressly requested. The website operator
-          reserves the right to take specific legal action if unsolicited advertising material, such as email spam, is
-          received. ​
-          </p>
-          <p>
-          <h4>3. Data collection on our website</h4> ​ Cookies ​ Some of our web pages use cookies. Cookies do not harm
-          your computer and do not contain any viruses. Cookies help make our website more user-friendly, efficient, and
-          secure. Cookies are small text files that are stored on your computer and saved by your browser. ​ Most of the
-          cookies we use are so-called "session cookies." They are automatically deleted after your visit. Other cookies
-          remain in your device's memory until you delete them. These cookies make it possible to recognize your browser
-          when you next visit the site. ​ You can configure your browser to inform you about the use of cookies so that
-          you can decide on a case-by-case basis whether to accept or reject a cookie. Alternatively, your browser can
-          be configured to automatically accept cookies under certain conditions or to always reject them, or to
-          automatically
-          delete cookies when closing your browser. Disabling cookies may limit the functionality of this website.
-          Cookies
-          which are necessary to allow electronic communications or to provide certain functions you wish to use (such
-          as the shopping cart) are stored pursuant to Art. 6 paragraph 1, letter f of DSGVO. The website operator has
-          a legitimate interest in the storage of cookies to ensure an optimized service provided free of technical
-          errors.
-          If other cookies (such as those used to analyze your surfing behavior) are also stored, they will be treated
-          separately in this privacy policy. Server log files ​ The website provider automatically collects and stores
-          information that your browser automatically transmits to us in "server log files". These are: · Browser type
-          and browser version · Operating system used · Referrer URL · Host name of the accessing computer · Time of the
-          server request · IP address ​ These data will not be combined with data from other sources. The basis for data
-          processing is Art. 6 (1) (f) DSGVO, which allows the processing of data to fulfill a contract or for measures
-          preliminary to a contract.
-          </p>
-          <p>
-          <h4>4. Analytics and advertising</h4>
-          Google Analytics ​ This website uses Google Analytics, a web analytics service. It is operated by Google Inc.,
-          1600 Amphitheatre
-          Parkway, Mountain View, CA 94043, USA. Google Analytics uses so-called "cookies". These are text files that
-          are
-          stored on your computer and that allow an analysis of the use of the website by you. The information generated
-          by the cookie about your use of this website is usually transmitted to a Google server in the USA and stored
-          there. Google Analytics cookies are stored based on Art. 6 (1) (f) DSGVO. The website operator has a
-          legitimate
-          interest in analyzing user behavior to optimize both its website and its advertising. ​ ​ Browser plugin ​ You
-          can prevent these cookies being stored by selecting the appropriate settings in your browser. However, we wish
-          to point out that doing so may mean you will not be able to enjoy the full functionality of this website. You
-          can also prevent the data generated by cookies about your use of the website (incl. your IP address) from
-          being
-          passed to Google, and the processing of these data by Google, by downloading and installing the browser plugin
-          available at the following link: https://tools.google.com/dlpage/gaoptout?hl=en. Objecting to the collection
-          of data ​ You can prevent the collection of your data by Google Analytics by clicking on the following link.
-          An opt-out cookie will be set to prevent your data from being collected on future visits to this site: Disable
-          Google Analytics. For more information about how Google Analytics handles user data, see Google's privacy
-          policy:
-          https://support.google.com/analytics/answer/6004245?hl=en. Demographic data collection by Google Analytics ​
-          This website uses Google Analytics' demographic features. This allows reports to be generated containing
-          statements
-          about the age, gender, and interests of site visitors. This data comes from interest-based advertising from
-          Google
-          and third-party visitor data. This collected data cannot be attributed to any specific individual person. You
-          can disable this feature at any time by adjusting the ads settings in your Google account or you can forbid
-          the
-          collection of your data by Google Analytics as described in the section "Refusal of data collection". ​ ​
-          Google
-          AdWords and Google Conversion Tracking ​ This website uses Google AdWords. AdWords is an online advertising
-          program
-          from Google Inc., 1600 Amphitheater Parkway, Mountain View, CA 94043, United States ("Google"). As part of
-          Google
-          AdWords, we use so-called conversion tracking. When you click on an ad served by Google, a conversion tracking
-          cookie is set. Cookies are small text files that your internet browser stores on your computer. These cookies
-          expire after 30 days and are not used for personal identification of the user. Should the user visit certain
-          pages of the website and the cookie has not yet expired, Google and the website can tell that the user clicked
-          on the ad and proceeded to that page. Each Google AdWords advertiser has a different cookie. Thus, cookies
-          cannot
-          be tracked using the website of an AdWords advertiser. The information obtained using the conversion cookie is
-          used to create conversion statistics for the AdWords advertisers who have opted for conversion tracking.
-          Customers
-          are told the total number of users who clicked on their ad and were redirected to a conversion tracking tag
-          page.
-          However, advertisers do not obtain any information that can be used to personally identify users. If you do
-          not
-          want to participate in tracking, you can opt-out of this by easily disabling the Google Conversion Tracking
-          cookie
-          by changing your browser settings. In doing so, you will not be included in the conversion tracking
-          statistics.
-          Conversion cookies are stored based on Art. 6 (1) (f) DSGVO. The website operator has a legitimate interest in
-          analyzing user behavior to optimize both its website and its advertising. For more information about Google
-          AdWords
-          and Google Conversion Tracking, see the Google Privacy Policy: https://www.google.de/policies/privacy/. You
-          can
-          configure your browser to inform you about the use of cookies so that you can decide on a case-by-case basis
-          whether to accept or reject a cookie. Alternatively, your browser can be configured to automatically accept
-          cookies
-          under certain conditions or to always reject them, or to automatically delete cookies when closing your
-          browser.
-          Disabling cookies may limit the functionality of this website. ​ ​
-          </p>
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
-  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Custom scripts for this template -->
-  <script src="js/new-age.min.js"></script>
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-121844096-1"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'UA-121844096-1');
-  </script>
-
-
 
 </body>
 
